@@ -6,6 +6,6 @@ to navigate use the sidebar or my table of contents.
 ### Help with OS-
 Nothing has been posted in, help with OS
 ### who are we?
-
+Dylan you put this
 ### announcements and updates 
 
