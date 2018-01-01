@@ -1,0 +1,1 @@
+(c) 2018 by LeafOS, anyone can use this text, as long as referenced back to us.
